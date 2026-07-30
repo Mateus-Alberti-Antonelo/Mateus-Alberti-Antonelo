@@ -25,9 +25,7 @@
 </p>
 
 <p align="center">
-  Tenho interesse particular em <b>Banco de Dados</b> e no ciclo completo de desenvolvimento de<br>
-  software — da modelagem à construção de aplicações. Busco unir a vivência prática do dia a dia<br>
-  com uma formação técnica sólida, com foco em qualidade e boas práticas de engenharia.
+  Atualmente atuo na área de Banco de Dados, onde estou adquirindo forte vivência prática em modelagem, consulta e estrutura de dados. Busco futuramente migrar para o <b>Desenvolvimento<b> Backend, unindo essa bagagem em dados com a construção de APIs, regras de negócio e microsserviços. Meu foco é entregar aplicações robustas, escaláveis e de alta qualidade.
 </p>
 
 ## 🎓 Formação & Tecnologias
@@ -59,9 +57,9 @@
 
 Consolidar uma base sólida em Engenharia de Software através da graduação na UTFPR
 Aprofundar conhecimentos avançados em Banco de Dados
-Evoluir como desenvolvedor, com foco em qualidade e boas práticas
+Evoluir como desenvolvedor, com foco em qualidade e boas práticas.
 Contribuir com projetos que gerem impacto real
-Compartilhar conhecimento com a comunidade de tecnologia
+Compartilhar conhecimento com a comunidade de tecnologia.
 
 </div>
 
