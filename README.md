@@ -50,8 +50,6 @@ Modelagem de dados em ambiente corporativo
 
 <p align="center"><b>Engenharia de Software</b> — UTFPR <i>(cursando)</i></p>
 
-<div align="center">
-
 **Banco de Dados**
 
 - IBM Db2
@@ -68,8 +66,6 @@ Modelagem de dados em ambiente corporativo
 - CSS
 - JavaScript
 - Git & GitHub
-
-</div>
 
 <br>
 
