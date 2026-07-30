@@ -32,7 +32,7 @@
 
 ## 🎓 Formação & Tecnologias
 
-<p align="center"><b>Engenharia de Software</b> — UTFPR <i>(cursando)</i></p>
+<p><b>Engenharia de Software</b> — UTFPR <i>(cursando)</i></p>
 
 **Banco de Dados**
 
@@ -73,11 +73,7 @@ Compartilhar conhecimento com a comunidade de tecnologia
   <a href="https://linkedin.com/in/SEU-LINK">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:SEUEMAIL">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
+  
 <br>
 
 <p align="center"><i>"A melhor forma de prever o futuro é construí-lo."</i></p>
