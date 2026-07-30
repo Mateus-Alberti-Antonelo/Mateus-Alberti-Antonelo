@@ -16,7 +16,7 @@
 
 <br>
 
-<h2 align="center">🧭 Sobre mim</h2>
+<h2 align="center">Sobre mim</h2>
 
 <p align="center">
   Atuo como <b>DBA Trainee na CISS</b>, onde trabalho com <b>IBM Db2</b>, consultas SQL e modelagem<br>
@@ -29,22 +29,6 @@
   software — da modelagem à construção de aplicações. Busco unir a vivência prática do dia a dia<br>
   com uma formação técnica sólida, com foco em qualidade e boas práticas de engenharia.
 </p>
-
-<br>
-
-## 💼 Experiência
-
-<div align="center">
-
-**DBA Trainee** · CISS
-
-Administração e manutenção de bancos de dados em IBM Db2
-Elaboração e otimização de consultas SQL
-Modelagem de dados em ambiente corporativo
-
-</div>
-
-<br>
 
 ## 🎓 Formação & Tecnologias
 
