@@ -10,7 +10,7 @@
   <a href="https://linkedin.com/in/SEU-LINK">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:SEU-EMAIL">
+  <a href="mailto:mateusalberti.antonelo@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-24292F?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail"/>
   </a>
 </p>
